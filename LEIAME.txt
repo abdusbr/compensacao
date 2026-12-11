@@ -1,0 +1,5 @@
+Como publicar no GitHub Pages:
+1. Crie um repositório no GitHub (ex.: compensacao).
+2. Envie todos estes arquivos para a raiz do repositório.
+3. Em Settings > Pages, escolha "Deploy from a branch", branch main, pasta /root.
+4. Seu link será https://SEU-USUARIO.github.io/compensacao/
